@@ -1,0 +1,557 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#f8f3ed">
+<title>个人优势测评｜逐题问卷</title>
+<style>
+:root{--ink:#172033;--muted:#697386;--line:#e5e9f0;--bg:#f5f7fb;--card:#fff;--brand:#4569d4;--brand-soft:#edf1ff;--green:#21866a;--green-soft:#eaf6f1;--amber:#ad7620;--amber-soft:#fff5e4;--gray-soft:#f0f2f5;--shadow:0 10px 30px rgba(31,48,82,.07)}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;line-height:1.55;-webkit-font-smoothing:antialiased}button{font:inherit;cursor:pointer}.app{max-width:720px;margin:0 auto;min-height:100dvh;padding:0 16px 32px}.topbar{padding:calc(14px + env(safe-area-inset-top)) 2px 14px;display:flex;justify-content:space-between;align-items:center}.brand{font-size:14px;font-weight:750;letter-spacing:.04em;color:#43516b}.top-pill{font-size:12px;color:#52617a;background:#e9edf5;border-radius:999px;padding:5px 10px}.hero{padding:22px 4px 18px}.eyebrow{font-size:12px;font-weight:700;letter-spacing:.12em;color:var(--brand);text-transform:uppercase}.hero h1{font-size:30px;line-height:1.2;margin:8px 0 10px;letter-spacing:-.04em}.hero p{font-size:14px;color:var(--muted);margin:0;max-width:560px}.panel{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:20px;box-shadow:var(--shadow);margin:12px 0}.rule-title{font-size:15px;font-weight:750;margin:0 0 12px}.capacity-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}.capacity{border:1px solid var(--line);border-radius:14px;padding:12px;background:#fff}.capacity .cap-label{font-size:13px;font-weight:700}.capacity .cap-num{font-size:21px;font-weight:800;margin-top:3px;font-variant-numeric:tabular-nums}.capacity small{color:var(--muted);font-size:11px}.capacity.done{background:var(--green-soft);border-color:#cce8dc}.notice{font-size:13px;color:#536077;background:#f5f7fb;border-radius:13px;padding:12px 13px;margin-top:14px}.primary,.secondary,.quiet{border:0;border-radius:14px;padding:14px 18px;font-weight:750;min-height:48px}.primary{background:var(--brand);color:#fff;box-shadow:0 6px 14px rgba(69,105,212,.2)}.primary:disabled{background:#b8c2db;box-shadow:none;cursor:not-allowed}.secondary{background:#eef1f7;color:#34415b}.quiet{background:transparent;color:#647087;padding:10px 12px;min-height:40px}.actions{display:flex;gap:10px;margin-top:18px}.actions>*{flex:1}.tiny-link{color:var(--brand);background:none;border:0;padding:8px 0;font-size:13px;font-weight:650}.progress-wrap{padding:5px 2px 13px}.progress-line{height:7px;border-radius:20px;background:#e6eaf2;overflow:hidden}.progress-fill{height:100%;background:linear-gradient(90deg,#5276dc,#6d8ce7);border-radius:20px;transition:width .2s}.progress-meta{display:flex;justify-content:space-between;color:var(--muted);font-size:12px;margin-bottom:8px}.mini-counts{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin:0 0 14px}.mini{border:1px solid var(--line);border-radius:12px;background:#fff;padding:8px 5px;text-align:center;min-width:0}.mini strong{display:block;font-size:16px;line-height:1.3}.mini span{font-size:10px;color:var(--muted);display:block;white-space:nowrap}.mini.full{border-color:#b9dfd0;background:var(--green-soft)}.overview-panel{padding:16px}.overview-title{display:flex;justify-content:space-between;align-items:center;gap:8px;margin:0 0 10px;font-size:15px;font-weight:800}.overview-hint{font-size:11px;color:var(--muted);font-weight:500}.overview-group{margin-top:12px}.overview-group h4{font-size:12px;color:#596782;margin:0 0 7px;display:flex;justify-content:space-between}.overview-chips{display:flex;flex-wrap:wrap;gap:7px}.overview-chip{border:1px solid var(--line);background:#fff;color:#46536b;border-radius:10px;padding:7px 9px;font-size:12px;min-height:36px}.overview-chip.selected{border-color:#aebbe9;background:var(--brand-soft);color:#3858b2}.overview-chip.current{box-shadow:0 0 0 2px var(--brand);font-weight:800}.overview-chip.unanswered{border-style:dashed;color:#8993a5}.overview-chip small{font-size:10px;color:inherit;opacity:.8;margin-right:3px}.mini.over{border-color:#e8b8a7;background:#fff1ec}.mini.over strong{color:#b3442e}.question-card{padding:20px 18px}.tags{display:flex;gap:7px;align-items:center;flex-wrap:wrap}.tag{font-size:11px;font-weight:700;padding:5px 9px;border-radius:999px;background:var(--brand-soft);color:#3f5fbd}.tag.domain{background:#f0f2f6;color:#657087}.question-card h2{font-size:27px;line-height:1.25;margin:13px 0 8px;letter-spacing:-.03em}.question-sub{font-size:13px;color:var(--muted);margin:0 0 16px}.desc-list{list-style:none;padding:0;margin:0 0 20px;display:grid;gap:9px}.desc-list li{position:relative;padding-left:22px;font-size:14px;color:#38445a}.desc-list li:before{content:"✓";position:absolute;left:0;top:0;color:var(--green);font-weight:800}.prompt{font-size:13px;font-weight:750;margin:0 0 10px}.choice-list{display:grid;gap:9px}.choice{width:100%;text-align:left;border:1.5px solid var(--line);background:#fff;border-radius:15px;padding:13px 13px;display:flex;align-items:center;gap:11px;transition:.15s}.choice:active{transform:scale(.995)}.choice.selected{border-color:var(--brand);background:var(--brand-soft);box-shadow:0 0 0 2px rgba(69,105,212,.07)}.choice:disabled{opacity:.42;background:#f3f4f6;cursor:not-allowed}.radio{width:19px;height:19px;border:1.7px solid #aab3c3;border-radius:50%;flex:none;display:grid;place-items:center}.selected .radio{border-color:var(--brand)}.selected .radio:after{content:"";width:9px;height:9px;border-radius:50%;background:var(--brand)}.choice-main{flex:1;min-width:0}.choice-label{font-weight:750;font-size:14px}.choice-hint{font-size:11px;color:var(--muted);margin-top:2px}.choice-right{text-align:right;white-space:nowrap}.choice-score{font-size:15px;font-weight:800;color:#35435f}.choice-slots{font-size:10px;color:var(--muted)}.choice.selected .choice-score{color:var(--brand)}.footnote{font-size:11px;color:#7a8496;margin:13px 2px 0}.nav-row{display:flex;gap:10px;margin:14px 0 5px}.nav-row button{flex:1}.result-shortcut{margin:12px 0 5px}.result-shortcut button{width:100%}.center{text-align:center}.result-head{text-align:center;padding:18px 8px 12px}.result-head .check{width:54px;height:54px;border-radius:50%;display:grid;place-items:center;background:var(--green-soft);color:var(--green);font-size:26px;font-weight:800;margin:0 auto 12px}.result-head h2{font-size:25px;margin:0 0 6px}.result-head p{font-size:13px;color:var(--muted);margin:0}.section-title{font-size:16px;font-weight:800;margin:0 0 13px}.score-list{display:grid;gap:11px}.score-row{display:grid;grid-template-columns:78px 1fr 36px;gap:10px;align-items:center}.score-name{font-size:13px;font-weight:700}.bar{height:9px;border-radius:20px;background:#edf0f5;overflow:hidden}.bar>i{display:block;height:100%;border-radius:20px;background:#6480d6}.score-val{text-align:right;font-size:13px;font-weight:800;font-variant-numeric:tabular-nums}.score-meta{font-size:10px;color:var(--muted);margin-top:2px}.rank-badge{font-size:10px;color:#596782;background:#eef1f7;border-radius:6px;padding:2px 5px;margin-left:4px}.group-block{margin-top:14px}.group-block h4{font-size:13px;margin:0 0 7px;color:#596782}.chips{display:flex;flex-wrap:wrap;gap:7px}.chip{font-size:12px;padding:6px 10px;border-radius:999px;background:#f0f2f6;color:#3d4a62}.career{border:1px solid var(--line);border-radius:14px;padding:13px;margin-top:9px}.career-top{display:flex;justify-content:space-between;gap:10px;align-items:center}.career-name{font-size:14px;font-weight:800}.career-score{font-size:17px;font-weight:850;color:var(--brand)}.career-types{font-size:11px;color:var(--muted);margin:4px 0}.career-jobs{font-size:12px;color:#4e5a70}.disclaimer{font-size:12px;line-height:1.6;color:#687489;background:#f5f7fb;padding:12px;border-radius:12px;margin-top:13px}.result-actions{display:grid;grid-template-columns:1fr 1fr;gap:9px;margin-top:14px}.result-actions button{width:100%}
+.export-actions{grid-template-columns:1fr 1fr}
+.export-hint{font-size:11px;color:var(--muted);text-align:center;margin:8px 0 0}
+@media(max-width:600px){
+  .export-actions{grid-template-columns:1fr}
+  .export-actions button{min-height:46px}
+  .export-hint{font-size:10px;line-height:1.5}
+}
+.hidden{display:none!important}.saved-note{font-size:11px;color:var(--green);text-align:center;margin:8px 0 0}.error{color:#b34444;font-size:12px;margin-top:8px}.footer{font-size:11px;color:#929bad;text-align:center;padding:20px 0 5px}
+
+@media(max-width:600px){
+  body{padding-bottom:calc(92px + env(safe-area-inset-bottom))}
+  .app{padding-left:12px;padding-right:12px;padding-bottom:18px}
+  .topbar{
+    position:sticky;top:0;z-index:30;
+    margin:0 -12px;padding:calc(8px + env(safe-area-inset-top)) 14px 8px;
+    min-height:48px;background:rgba(245,247,251,.97);
+    border-bottom:1px solid rgba(229,233,240,.85);
+    backdrop-filter:blur(10px)
+  }
+  .brand{font-size:12px}
+  .top-pill{font-size:11px;padding:4px 8px}
+  #quizView>.hero{display:none}
+  .progress-wrap{
+    position:sticky;top:48px;z-index:25;
+    margin:0 -12px;padding:9px 14px 10px;
+    background:rgba(245,247,251,.97);
+    backdrop-filter:blur(10px);
+    border-bottom:1px solid rgba(229,233,240,.7)
+  }
+  .progress-meta{font-size:12px;margin-bottom:6px}
+  .progress-line{height:5px}
+  .mini-counts{grid-template-columns:repeat(4,minmax(0,1fr));gap:5px;margin:9px 0 10px}
+  .mini{padding:5px 3px;border-radius:9px}
+  .mini strong{font-size:13px}
+  .mini span{font-size:9px}
+  .overview-details{margin:8px 0 10px}
+  .overview-details>summary{
+    list-style:none;display:flex;justify-content:space-between;align-items:center;gap:8px;
+    padding:10px 12px;border:1px solid var(--line);border-radius:12px;
+    background:#fff;color:#34415b;font-size:13px;font-weight:750
+  }
+  .overview-details>summary::-webkit-details-marker{display:none}
+  .overview-details>summary:after{content:"展开⌄";font-size:11px;color:var(--brand);font-weight:650}
+  .overview-details[open]>summary:after{content:"收起⌃"}
+  .overview-details .overview-panel{margin:7px 0;padding:12px;border-radius:13px}
+  .overview-title{font-size:13px}
+  .overview-chip{min-height:34px;padding:6px 8px;font-size:11px}
+  .question-card{padding:15px 13px;margin:9px 0 12px;border-radius:17px;scroll-margin-top:112px}
+  .question-card h2{font-size:24px;margin:9px 0 5px}
+  .question-sub{font-size:12px;margin-bottom:10px}
+  .desc-list{gap:6px;margin-bottom:12px}
+  .desc-list li{font-size:13px;line-height:1.45;padding-left:19px}
+  .prompt{font-size:12px;margin-bottom:7px}
+  .choice-list{gap:7px}
+  .choice{padding:10px 10px;border-radius:12px;gap:9px}
+  .radio{width:17px;height:17px}
+  .selected .radio:after{width:8px;height:8px}
+  .choice-label{font-size:13px}
+  .choice-hint{font-size:10px}
+  .choice-score{font-size:14px}
+  .choice-slots{font-size:9px}
+  .footnote{font-size:10px;margin-top:9px}
+  .mobile-bottom-dock{
+    position:fixed;left:0;right:0;bottom:0;z-index:40;
+    padding:8px 12px calc(8px + env(safe-area-inset-bottom));
+    background:rgba(255,255,255,.97);
+    border-top:1px solid var(--line);
+    box-shadow:0 -5px 20px rgba(31,48,82,.08);
+    backdrop-filter:blur(12px)
+  }
+  .mobile-bottom-dock .nav-row{margin:0;gap:9px}
+  .mobile-bottom-dock .nav-row button{
+    min-height:48px;padding:11px 10px;border-radius:12px;font-size:14px
+  }
+  .mobile-bottom-dock .result-shortcut{margin:7px 0 0}
+  .mobile-bottom-dock .result-shortcut button{min-height:44px;padding:10px}
+  #backIntroBtn{margin-top:8px}
+  .balanceNotice,.notice{font-size:12px}
+}
+
+@media(min-width:600px){.app{padding-left:24px;padding-right:24px}.hero h1{font-size:36px}.question-card{padding:25px}.capacity-grid{grid-template-columns:repeat(4,minmax(0,1fr))}.mini-counts{gap:10px}.mini{padding:10px}}
+@media print{body{background:#fff}.app{max-width:100%;padding:0}.topbar,.hero,.progress-wrap,.mini-counts,.nav-row,.result-actions,.footer{display:none!important}.panel{box-shadow:none;border:0;padding:0}.result-head{padding:0}.career,.score-row{break-inside:avoid}}
+
+/* ===== A版：温暖轻奢视觉优化（仅覆盖样式，不改变测评交互与计分） ===== */
+:root{
+  --ink:#382b23;--muted:#817367;--line:#eadfd3;--bg:#f8f3ed;--card:#fffdf9;
+  --brand:#8a6847;--brand-soft:#f6ecdf;--green:#647d65;--green-soft:#edf4ed;
+  --amber:#b28a52;--amber-soft:#fbf3e7;--gray-soft:#f3eee8;
+  --shadow:0 14px 34px rgba(87,62,39,.075)
+}
+body{
+  background:
+    radial-gradient(circle at 92% 2%,rgba(222,199,169,.22),transparent 25%),
+    radial-gradient(circle at 4% 12%,rgba(246,232,215,.55),transparent 28%),
+    linear-gradient(180deg,#fcf8f3 0%,#f8f3ed 100%);
+  color:var(--ink)
+}
+.brand{color:#70543a;letter-spacing:.075em}
+.top-pill{color:#7d6348;background:#f5ecdf;border:1px solid #eadbca}
+.hero .eyebrow{color:#a17b4b;letter-spacing:.16em}
+.hero h1,.result-head h2{color:#35271e}
+.hero p,.result-head p{color:#7c6d60}
+.panel{
+  background:linear-gradient(180deg,rgba(255,254,251,.98),rgba(255,251,246,.98));
+  border:1px solid #eadfd3;border-radius:23px;
+  box-shadow:0 14px 34px rgba(87,62,39,.07)
+}
+.notice{color:#756658;background:linear-gradient(180deg,#fbf7f1,#f7efe5);border:1px solid #eee2d5}
+.primary{background:linear-gradient(180deg,#9a7953,#80603f);box-shadow:0 7px 16px rgba(138,104,71,.2)}
+.primary:disabled{background:#cbbda9;box-shadow:none}
+.secondary{background:linear-gradient(180deg,#f7f0e7,#f0e5d8);color:#604a35}
+.quiet,.tiny-link{color:#8a6847}
+.progress-line{background:#eee4d8}
+.progress-fill{background:linear-gradient(90deg,#c4a16e,#8d6a46)}
+.mini,.capacity,.overview-chip,.choice,.career{border-color:#eadfd3}
+.mini,.capacity{background:#fffdfa}
+.mini.full,.capacity.done{background:#eff5ee;border-color:#d6e5d4}
+.mini.over{background:#fff2ec;border-color:#e9cabb}
+.overview-details>summary{background:#fffdfa;color:#604a35;border-color:#eadfd3}
+.overview-chip{background:#fffdfa;color:#6d5947}
+.overview-chip.selected{background:#f6ecdf;border-color:#c9aa83;color:#775a38}
+.overview-chip.current{box-shadow:0 0 0 2px #a78356}
+.tag{background:#f5eadb;color:#805f3c}
+.tag.domain{background:#f1ece6;color:#77695e}
+.question-card h2{color:#35271e}
+.desc-list li{color:#594b40}
+.desc-list li:before{color:#71866b}
+.choice{background:#fffdfa}
+.choice.selected{border-color:#a17b4d;background:#faf2e8;box-shadow:0 0 0 2px rgba(161,123,77,.09)}
+.selected .radio{border-color:#8a6847}
+.selected .radio:after{background:#8a6847}
+.choice.selected .choice-score{color:#8a6847}
+.mobile-bottom-dock{background:rgba(255,251,246,.97);border-color:#eadfd3;box-shadow:0 -5px 20px rgba(87,62,39,.08)}
+.result-head .check{background:linear-gradient(180deg,#c9a979,#9b774a);color:#fffaf3;box-shadow:0 10px 22px rgba(155,119,74,.22)}
+.section-title{color:#3c2e24;font-size:17px}
+.section-title:before{content:"";display:inline-block;width:5px;height:19px;border-radius:99px;background:linear-gradient(180deg,#cfb07d,#9b7549);margin-right:9px;vertical-align:-4px}
+.bar{background:#eee5da}
+.bar>i{background:linear-gradient(90deg,#c8a675,#94704a)}
+.rank-badge{background:#f4eadc;color:#806246}
+.chip{background:#f6eee4;color:#6b5138;border:1px solid #eee0cf}
+.group-block{margin-top:14px;padding:14px;border:1px solid #eee2d6;border-radius:17px}
+.group-block h4{color:#5b4735}
+.group-block.core{background:linear-gradient(180deg,#fff9f0,#fbf1e2);border-color:#ead9c3}
+.group-block.potential{background:linear-gradient(180deg,#fffdf9,#f8f2e9)}
+.group-block.edge{background:linear-gradient(180deg,#f7f3ee,#f1ebe4)}
+.career{background:linear-gradient(180deg,#fffdfa,#fcf6ef)}
+.career-score{color:#8a6847}
+.summary-panel{overflow:hidden}
+.summary-kicker{font-size:10px;font-weight:800;letter-spacing:.18em;color:#a17b4b;text-transform:uppercase;margin-bottom:7px}
+.summary-title{font-size:24px;line-height:1.25;margin:0 0 8px;color:#35271e}
+.summary-intro{font-size:14px;line-height:1.85;color:#706155;margin:0 0 16px}
+.summary-core-list{display:grid;gap:9px}
+.summary-core-item{padding:11px 12px;border-radius:13px;background:linear-gradient(180deg,#fffaf2,#f8efe3);border:1px solid #eee0ce}
+.summary-core-top{display:flex;justify-content:space-between;gap:8px;align-items:center}
+.summary-core-name{font-weight:800;color:#5b432c;font-size:14px}
+.summary-core-score{font-size:13px;color:#896947;font-weight:800;white-space:nowrap}
+.summary-core-keywords{font-size:11px;line-height:1.65;color:#827264;margin-top:4px}
+.summary-grid{display:grid;grid-template-columns:1fr 1fr;gap:11px;margin-top:13px}
+.summary-card{padding:13px;border:1px solid #eadfd3;border-radius:16px;background:#fffdfa;min-width:0}
+.summary-card h4{font-size:13px;margin:0 0 9px;color:#624b36}
+.summary-list{display:grid;gap:9px}
+.summary-line{display:flex;justify-content:space-between;gap:8px;align-items:flex-start;font-size:12px;color:#665343}
+.summary-line b{color:#443326}
+.summary-line small{display:block;font-size:10px;color:#8b7b6d;line-height:1.5;margin-top:2px}
+.summary-line-score{white-space:nowrap;font-weight:800;color:#8a6847}
+.result-actions button{border-radius:15px}
+.export-hint{color:#89796c}
+.footer{color:#9b8e82}
+@media(max-width:600px){
+  .topbar{background:rgba(252,248,243,.97);border-bottom-color:rgba(234,223,211,.9)}
+  .progress-wrap{background:rgba(252,248,243,.97);border-bottom-color:rgba(234,223,211,.8)}
+  .summary-grid{grid-template-columns:1fr}
+  .summary-title{font-size:22px}
+  .summary-intro{font-size:13px}
+  .summary-card{padding:12px}
+  .panel{border-radius:20px}
+}
+
+</style>
+</head>
+<body>
+<div class="app">
+  <div class="topbar"><div class="brand">PERSONAL STRENGTHS · 自我探索</div><div class="top-pill">27项优势关键词</div></div>
+  <main id="introView">
+    <section class="hero"><div class="eyebrow">Strengths assessment</div><h1>发现你的优势组合</h1><p>请结合真实的生活、学习和工作经历，逐一判断每个关键词与你的符合程度。没有标准答案，请选择最贴近真实自己的选项。</p></section>
+    <section class="panel">
+      <h3 class="rule-title">作答规则</h3>
+      <div class="capacity-grid" id="introCaps"></div>
+      <div class="notice">
+        <p style="margin:0 0 10px"><b>本测评基于27个优势关键词</b>，涵盖思维、执行、关系三大维度，帮助你识别自身最突出的优势，为个人发展提供参考。</p>
+        <p style="margin:0 0 8px">请结合长期、真实的表现，为每个关键词选择一个最符合你的档位：</p>
+        <div style="display:grid;gap:7px;margin:0 0 10px">
+          <div><b>非常符合</b>：最能代表你</div>
+          <div><b>比较符合</b>：较能代表你</div>
+          <div><b>一般符合</b>：有一定体现</div>
+          <div><b>不太符合</b>：与你关联较弱</div>
+        </div>
+        <p style="margin:0">每个关键词只能选择一档，<b>每档最多7个</b>。完成27个关键词的归类后，即可查看测评结果。</p>
+      </div>
+      <div class="notice">评分对应：非常符合 5分；比较符合 3分；一般符合 1分；不太符合 0分。完成后自动统计九种优势类型及六类职业倾向。</div>
+      <div class="actions"><button class="primary" id="startBtn">开始测评</button><button class="secondary hidden" id="resumeBtn">继续上次答题</button></div>
+      <div class="center"><button class="tiny-link hidden" id="clearSavedBtn">清除本机保存的答题记录</button></div>
+      <p class="saved-note" id="savedNote"></p>
+    </section>
+    <div class="footer">测评内容依据沐言教练优势专题训练营课程整理</div>
+  </main>
+
+  <main id="quizView" class="hidden">
+    <section class="hero"><div class="eyebrow">Questionnaire</div><h1 style="font-size:25px;margin-bottom:5px">逐题作答</h1><p>请根据长期、真实的表现作答，不必选择“理想中的自己”。</p></section>
+    <div class="progress-wrap"><div class="progress-meta"><span id="progressText">第 1 / 27 题</span><span id="progressPct">4%</span></div><div class="progress-line"><div class="progress-fill" id="progressFill" style="width:0%"></div></div></div>
+    <div class="mini-counts" id="miniCounts"></div>
+    <details class="overview-details">
+      <summary><span>答题总览</span><span class="overview-hint">点击展开关键词，可直接跳转修改</span></summary>
+      <section class="panel overview-panel" aria-label="答题总览">
+        <div id="answerOverview"></div>
+      </section>
+    </details>
+    <div class="notice hidden" id="balanceNotice" role="status"></div>
+    <section class="panel question-card">
+      <div class="tags"><span class="tag domain" id="domainTag"></span><span class="tag" id="typeTag"></span></div>
+      <h2 id="keyword"></h2><p class="question-sub">请阅读下面的行为描述，再选择最符合你真实情况的一档。</p>
+      <ul class="desc-list" id="descList"></ul>
+      <p class="prompt">这个关键词与你的真实状态有多符合？</p>
+      <div class="choice-list" id="choiceList"></div>
+      <p class="footnote">提示：四档是相对排序。请把名额优先留给最能代表自己的关键词。</p>
+      <div class="error" id="questionError"></div>
+    </section>
+    <div class="mobile-bottom-dock">
+      <div class="nav-row"><button class="secondary" id="prevBtn">上一题</button><button class="primary" id="nextBtn" disabled>下一题</button></div>
+      <div class="result-shortcut"><button class="primary hidden" id="viewUpdatedBtn" type="button">查看更新后的测评结果</button></div>
+    </div>
+    <div class="center"><button class="tiny-link" id="backIntroBtn">暂时退出，返回说明页</button></div>
+  </main>
+
+  <main id="resultView" class="hidden">
+    <section class="hero result-head"><div class="check">✓</div><h2>谢谢你，认真看见自己</h2><p>这份报告记录了你对27个优势关键词的真实选择，愿它成为你认识自己、回顾经历的一个温柔起点。</p></section>
+    <section class="panel summary-panel">
+      <div class="summary-kicker">Your strengths portrait</div>
+      <h3 class="summary-title">先看看你的优势画像</h3>
+      <p class="summary-intro" id="summaryIntro"></p>
+      <div id="summaryCore" class="summary-core-list"></div>
+      <div class="summary-grid">
+        <div class="summary-card"><h4>你的优势领域</h4><div id="summaryDomain" class="summary-list"></div></div>
+        <div class="summary-card"><h4>值得探索的活动方向</h4><div id="summaryCareer" class="summary-list"></div></div>
+      </div>
+    </section>
+    <section class="panel"><h3 class="section-title">九种优势类型得分</h3><div id="scoreList" class="score-list"></div><div id="fixedGroups"></div></section>
+    <section class="panel"><h3 class="section-title">三大优势领域得分</h3><div id="domainScores" class="score-list"></div></section>
+    <section class="panel"><h3 class="section-title">职业六分仪</h3><div id="careerList"></div></section>
+    <section class="panel"><h3 class="section-title">本次作答分配核对</h3><div id="finalCounts" class="capacity-grid"></div><div class="result-actions export-actions">
+      <button class="secondary" id="saveImageBtn" type="button">保存结果长图</button>
+      <button class="primary" id="downloadBtn" type="button">下载个人优势成长报告（TXT）</button>
+    </div>
+    <p class="export-hint" id="exportHint" aria-live="polite">你可以保存长图留作纪念，也可以下载详细文字报告，慢慢回顾自己的优势关键词。</p><div class="center"><button class="tiny-link" id="editBtn">返回修改答案</button></div></section>
+    <div class="center"><button class="quiet" id="restartBtn">重新开始测评</button></div>
+    <div class="footer">本报告呈现本次自我评估结果，建议结合真实经历与具体情境理解，不必把任何一项结果视为固定标签。</div>
+  </main>
+</div>
+<script>
+const DATA = {"questions": [{"domain": "思维优势", "type": "学习力", "keyword": "思想开放", "desc": ["乐于接受一切新鲜事物，不断突破自己的认知边界", "喜欢接受新观点，乐于从不同立场中获得启发"]}, {"domain": "思维优势", "type": "学习力", "keyword": "求知欲", "desc": ["一旦对某个事情感兴趣，就会去了解这个事情的方方面面", "学习到新知识，会感觉充实、兴奋"]}, {"domain": "思维优势", "type": "学习力", "keyword": "搜集", "desc": ["喜欢从各种渠道获取资讯并对有用的信息进行收藏保存", "感觉任何资源都有潜在的用途，不忍割舍"]}, {"domain": "思维优势", "type": "创新力", "keyword": "灵活", "desc": ["善于举一反三，触类旁通", "对一个问题能进行多角度思考，找到多个解决办法", "遇到计划之外的状况，也能快速应变"]}, {"domain": "思维优势", "type": "创新力", "keyword": "跳脱", "desc": ["放松的时候会做很多幻想", "可以将不相关的东西建立关联，脑洞较大", "追求轻松和自由自在"]}, {"domain": "思维优势", "type": "创新力", "keyword": "革新", "desc": ["喜欢打破常规的做事方法", "喜欢把常见的东西，挖掘新的用途"]}, {"domain": "思维优势", "type": "分析力", "keyword": "逻辑", "desc": ["喜欢从现象中挖掘背后的原因和本质", "喜欢研究、拆解方法论"]}, {"domain": "思维优势", "type": "分析力", "keyword": "全局", "desc": ["喜欢拆解复杂问题，做出思维导图", "厌恶孤立信息，喜欢探究事件的关联性", "通常会思考全面再行动"]}, {"domain": "思维优势", "type": "分析力", "keyword": "精确", "desc": ["注重细节，对“错误”非常敏感", "喜欢使用明确的数据支撑判断和决策"]}, {"domain": "执行优势", "type": "驱动力", "keyword": "信念", "desc": ["心中有想要追求的理想", "特别重视工作的意义感和自我价值", "始终遵循内心的准则和价值观，不轻易动摇"]}, {"domain": "执行优势", "type": "驱动力", "keyword": "竞争", "desc": ["自我要求高，不服输", "愿意尝试别人做不到的事", "渴望胜利，获得第一"]}, {"domain": "执行优势", "type": "驱动力", "keyword": "成就", "desc": ["非常渴望有所建树，达到更高的层次", "无论是工作日还是休息日，每天都会想要追求有所成果"]}, {"domain": "执行优势", "type": "目标力", "keyword": "专注", "desc": ["一旦确定方向，就会摒除外界干扰", "能够长时间集中精力，保持在同一任务上的高效投入"]}, {"domain": "执行优势", "type": "目标力", "keyword": "坚持", "desc": ["在达成目标前，通常不会轻言放弃", "不会轻易动摇内心想法，始终如一"]}, {"domain": "执行优势", "type": "目标力", "keyword": "计划", "desc": ["喜欢制定各种行动计划", "注重过程是否正确，流程是否有序"]}, {"domain": "执行优势", "type": "行动力", "keyword": "行动", "desc": ["喜欢边做边想", "接到新任务，会快速响应", "想到就希望立刻动手做"]}, {"domain": "执行优势", "type": "行动力", "keyword": "挑战", "desc": ["敢于尝试、不怕失败", "喜欢和挑战的项目", "对于想做的事，很少考虑其风险"]}, {"domain": "执行优势", "type": "行动力", "keyword": "决断", "desc": ["能从多个看起来差不多的选项中迅速做抉择", "即使很紧急的情况，大脑仍然能保持高速运转"]}, {"domain": "关系优势", "type": "引领力", "keyword": "统领", "desc": ["比起服从，更喜欢指挥", "喜欢起带头作用", "敢于做决策，也愿意为决策负责"]}, {"domain": "关系优势", "type": "引领力", "keyword": "自信", "desc": ["对未来充满信心", "感觉自己有能力应对各种困难", "非常相信自己判断，并为此负责"]}, {"domain": "关系优势", "type": "引领力", "keyword": "表达", "desc": ["比起倾听，会更擅长表达", "有信心说服别人接受我的观点"]}, {"domain": "关系优势", "type": "交往力", "keyword": "信任", "desc": ["容易信任他人，相信他人是带着善意的", "即使刚认识也能说很多自己的事情"]}, {"domain": "关系优势", "type": "交往力", "keyword": "亲密", "desc": ["会主动用行动和语言表达对他人的喜欢", "会和朋友分享内心深处最真实的情感"]}, {"domain": "关系优势", "type": "交往力", "keyword": "主动", "desc": ["喜欢在社交场合主动与人打招呼，积极结识新朋友", "待人热情，乐于分享"]}, {"domain": "关系优势", "type": "共情力", "keyword": "平和宽容", "desc": ["能包容他人的不足，接纳不同的观点", "重视团队氛围、不喜欢冲突"]}, {"domain": "关系优势", "type": "共情力", "keyword": "支持", "desc": ["擅长倾听，给予他人情感支持和鼓励", "会力所能及地帮助他人"]}, {"domain": "关系优势", "type": "共情力", "keyword": "体察", "desc": ["很容易陷入到电影人物的情感世界，泪点低", "很容易体察到别人的情绪，容易换位思考"]}], "levels": [{"id": 0, "label": "非常符合", "score": 5, "capacity": 7, "hint": "最符合真实状态"}, {"id": 1, "label": "比较符合", "score": 3, "capacity": 7, "hint": "较符合，但不如上一档"}, {"id": 2, "label": "一般符合", "score": 1, "capacity": 7, "hint": "有一定符合之处"}, {"id": 3, "label": "不太符合", "score": 0, "capacity": 7, "hint": "相对不符合"}], "typeOrder": ["学习力", "创新力", "分析力", "驱动力", "目标力", "行动力", "引领力", "交往力", "共情力"], "fixedGroups": {"核心优势": ["目标力", "引领力", "交往力", "共情力"], "潜在优势": ["驱动力", "创新力", "学习力"], "边缘优势": ["分析力", "行动力"]}, "careers": [{"name": "研究分析类", "types": ["分析力", "学习力"], "jobs": "数据分析师、律师、法官、内科医生、产品研发、软件工程师、老师、学者、教练"}, {"name": "技术专家类", "types": ["行动力", "驱动力"], "jobs": "外科医生、剪辑师、摄影师、厨师、运动员、乐手、军人、手工达人"}, {"name": "影响表现类", "types": ["引领力", "交往力"], "jobs": "销售、公关、社群组织者、主持人、主播、培训师、演说家"}, {"name": "助人服务类", "types": ["共情力", "交往力"], "jobs": "老师、护士、客服、心理咨询师、咨询顾问、职业规划师、企业培训师、高管教练"}, {"name": "流程管理类", "types": ["目标力", "分析力"], "jobs": "财务、公务员、质检员、项目经理、社群运营、新媒体运营"}, {"name": "创意策划类", "types": ["创新力", "学习力"], "jobs": "平面设计、UI设计、建筑师、广告策划、画家、雕刻师、作曲家、编剧、短视频编导"}]};
+const STORAGE_KEY = 'strengths_questionnaire_v1';
+let answers = Array(DATA.questions.length).fill(null);
+let current = 0;
+let view = 'intro';
+const $ = id => document.getElementById(id);
+const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const counts = () => DATA.levels.map(l => answers.filter(a => a === l.id).length);
+const allDone = () => answers.every(a => a !== null);
+const isValidAllocation = () => counts().every((n,i) => n <= DATA.levels[i].capacity);
+function save(){try{localStorage.setItem(STORAGE_KEY,JSON.stringify({answers,current,view}));}catch(e){}}
+function load(){try{const x=JSON.parse(localStorage.getItem(STORAGE_KEY)||'null');if(x&&Array.isArray(x.answers)&&x.answers.length===DATA.questions.length){answers=x.answers.map(v=>Number.isInteger(v)&&v>=0&&v<4?v:null);current=Math.min(Math.max(0,Number(x.current)||0),DATA.questions.length-1);return true;}}catch(e){}return false;}
+function show(which){view=which;['intro','quiz','result'].forEach(v=>$(v+'View').classList.toggle('hidden',v!==which));save();window.scrollTo({top:0,behavior:'smooth'});}
+function renderIntro(){
+  $('introCaps').innerHTML=DATA.levels.map(l=>`<div class="capacity"><div class="cap-label">${l.label}</div><div class="cap-num">${l.capacity} <small>个名额</small></div><small>${l.score}分 / 个</small></div>`).join('');
+  const has=answers.some(a=>a!==null);$('resumeBtn').classList.toggle('hidden',!has);$('clearSavedBtn').classList.toggle('hidden',!has);$('savedNote').textContent=has?'检测到本机有未完成或已完成的答题记录。':'答题进度会尝试保存在当前浏览器本地。';
+}
+function renderCounts(){
+  const c=counts();
+  $('miniCounts').innerHTML=DATA.levels.map((l,i)=>`<div class="mini ${c[i]===l.capacity?'full':c[i]>l.capacity?'over':''}"><strong>${c[i]} / ${l.capacity}</strong><span>${l.label}</span></div>`).join('');
+}
+function renderOverview(){
+  const groups=DATA.levels.map((level,levelIndex)=>({
+    label:level.label,
+    items:DATA.questions.map((q,i)=>({q,i})).filter(x=>answers[x.i]===level.id),
+    levelIndex
+  }));
+  const unanswered=DATA.questions.map((q,i)=>({q,i})).filter(x=>answers[x.i]===null);
+  const renderGroup=(label,items,extraClass='')=>`<div class="overview-group"><h4><span>${label}</span><span>${items.length}题</span></h4><div class="overview-chips">${items.length?items.map(({q,i})=>`<button type="button" class="overview-chip ${answers[i]!==null?'selected':''} ${current===i?'current':''} ${extraClass}" data-jump="${i}" aria-label="跳转到第${i+1}题：${esc(q.keyword)}"><small>${i+1}.</small>${esc(q.keyword)}</button>`).join(''):'<span class="overview-hint">暂无</span>'}</div></div>`;
+  $('answerOverview').innerHTML=groups.map(g=>renderGroup(g.label,g.items)).join('')+renderGroup('尚未作答',unanswered,'unanswered');
+  $('answerOverview').querySelectorAll('[data-jump]').forEach(btn=>btn.addEventListener('click',()=>{
+    current=Number(btn.dataset.jump);
+    save();
+    renderQuestion();
+    window.scrollTo({top:0,behavior:'smooth'});
+  }));
+}
+function renderQuestion(){
+  const q=DATA.questions[current], selected=answers[current], c=counts();
+  $('progressText').textContent=`第 ${current+1} / ${DATA.questions.length} 题`;
+  const pct=Math.round(((current+(selected!==null?1:0))/DATA.questions.length)*100);
+  $('progressPct').textContent=pct+'%';$('progressFill').style.width=pct+'%';
+  $('domainTag').textContent=q.domain;$('typeTag').textContent=q.type;$('keyword').textContent=q.keyword;
+  $('descList').innerHTML=q.desc.map(d=>`<li>${esc(d)}</li>`).join('');
+  $('choiceList').innerHTML=DATA.levels.map(l=>{
+    const isSelected=selected===l.id;
+    // 已作答题目允许改入满额档位，形成临时空位/超额；未作答题目仍遵守容量限制。
+    const locked=c[l.id]>=l.capacity&&!isSelected&&selected===null;
+    const right=isSelected?'已选择':(c[l.id]>l.capacity?`超额 ${c[l.id]-l.capacity} 个`:(c[l.id]>=l.capacity?(selected!==null?'可调整':'名额已满'):`剩余 ${l.capacity-c[l.id]} 个`));
+    return `<button class="choice ${isSelected?'selected':''}" data-level="${l.id}" ${locked?'disabled':''} aria-pressed="${isSelected}"><span class="radio"></span><span class="choice-main"><span class="choice-label">${l.label}</span><span class="choice-hint">${l.hint}</span></span><span class="choice-right"><span class="choice-score">${l.score}分</span><br><span class="choice-slots">${right}</span></span></button>`;
+  }).join('');
+  $('choiceList').querySelectorAll('button').forEach(b=>b.addEventListener('click',()=>choose(Number(b.dataset.level))));
+  $('prevBtn').disabled=current===0;
+  $('nextBtn').disabled=selected===null;
+  $('nextBtn').textContent=current===DATA.questions.length-1?(allDone()&&isValidAllocation()?'查看测评结果':'检查并完成'):'下一题';
+  $('viewUpdatedBtn').classList.toggle('hidden',!(allDone()&&isValidAllocation()));
+  $('questionError').textContent='';
+  const cNow=counts(), hasOverflow=cNow.some((n,i)=>n>DATA.levels[i].capacity);
+  $('balanceNotice').classList.toggle('hidden',!hasOverflow);
+  $('balanceNotice').textContent=hasOverflow?'正在调整分组：目前至少有一档超过7个。请继续修改其他已答题目，将多出的关键词调整到未满7个的档位；确保四档各不超过7个后，即可查看结果。':' ';
+  renderCounts();
+  renderOverview();
+}
+function choose(level){
+  const old=answers[current];if(old===level)return;
+  const c=counts();
+  // 新题必须遵守名额；已答题目可暂时移入满额档，便于与另一题交换档位。
+  if(old===null&&c[level]>=DATA.levels[level].capacity){$('questionError').textContent='这一档的名额已满。请先完成或调整已答题目，释放名额后再选择。';return;}
+  answers[current]=level;save();renderQuestion();
+}
+function next(){
+  if(answers[current]===null){$('questionError').textContent='请先为本题选择一个档位。';return;}
+  if(current<DATA.questions.length-1){current++;save();renderQuestion();document.querySelector('.question-card').scrollIntoView({behavior:'smooth',block:'start'});return;}
+  if(allDone()&&isValidAllocation()){renderResults();show('result');return;}
+  if(allDone()){$('questionError').textContent='27题已全部作答，但至少有一档超过7个。请通过答题总览继续调整，确保四档各不超过7个。';}
+  else{$('questionError').textContent='还有题目未完成。请通过答题总览点击未作答题目，或使用“上一题”检查。';}
+}
+function prev(){if(current>0){current--;save();renderQuestion();document.querySelector('.question-card').scrollIntoView({behavior:'smooth',block:'start'});}}
+function calc(){
+  const typeScores={};DATA.typeOrder.forEach(t=>typeScores[t]=0);
+  DATA.questions.forEach((q,i)=>{if(answers[i]!==null)typeScores[q.type]+=DATA.levels[answers[i]].score;});
+  const typeRanks=DATA.typeOrder.map((name,index)=>({name,score:typeScores[name],index})).sort((a,b)=>b.score-a.score||a.index-b.index);
+  const domains=['思维优势','执行优势','关系优势'].map(name=>({name,score:DATA.questions.filter(q=>q.domain===name).reduce((s,q,i)=>{const idx=DATA.questions.indexOf(q);return s+(answers[idx]===null?0:DATA.levels[answers[idx]].score)},0)}));
+  const careers=DATA.careers.map((c,index)=>({ ...c,index,score:c.types.reduce((s,t)=>s+typeScores[t],0)})).sort((a,b)=>b.score-a.score||a.index-b.index);
+  return {typeScores,typeRanks,domains,careers};
+}
+function renderResults(){
+  const r=calc();
+  const rankGroups=[
+    {name:'核心优势',subtitle:'本次排名第1–4位',className:'core',items:r.typeRanks.slice(0,4)},
+    {name:'潜在优势',subtitle:'本次排名第5–7位',className:'potential',items:r.typeRanks.slice(4,7)},
+    {name:'边缘优势',subtitle:'本次排名第8–9位',className:'edge',items:r.typeRanks.slice(7,9)}
+  ];
+  const domainTypes={
+    '思维优势':['学习力','创新力','分析力'],
+    '执行优势':['驱动力','目标力','行动力'],
+    '关系优势':['引领力','交往力','共情力']
+  };
+  const domainRanks=[...r.domains].sort((a,b)=>b.score-a.score);
+  const topDomain=domainRanks[0];
+  const topCareers=r.careers.slice(0,2);
+  const coreNames=rankGroups[0].items.map(x=>x.name).join('、');
+  const potentialNames=rankGroups[1].items.map(x=>x.name).join('、');
+  $('summaryIntro').textContent=`从这次选择来看，${coreNames}是目前得分相对靠前的四种优势。${potentialNames}位于第5至第7位，也值得你在不同的生活、学习和工作情境中继续观察。优势不是固定标签，真正重要的是它们如何在你的日常经历中发挥作用。`;
+  $('summaryCore').innerHTML=rankGroups[0].items.map((x,i)=>{
+    const words=DATA.questions.filter(q=>q.type===x.name).map(q=>q.keyword);
+    return `<div class="summary-core-item"><div class="summary-core-top"><span class="summary-core-name">${i+1}. ${esc(x.name)}</span><span class="summary-core-score">${x.score}分</span></div><div class="summary-core-keywords">相关关键词：${words.map(esc).join(' · ')}</div></div>`;
+  }).join('');
+  $('summaryDomain').innerHTML=domainRanks.map((d,i)=>{
+    const label=i===0?'本次得分最高':i===1?'其次':'';
+    return `<div class="summary-line"><div><b>${esc(d.name)}</b><small>${label} · ${domainTypes[d.name].join('、')}</small></div><span class="summary-line-score">${d.score}/45</span></div>`;
+  }).join('');
+  $('summaryCareer').innerHTML=topCareers.map((c,i)=>`<div class="summary-line"><div><b>${i+1}. ${esc(c.name)}</b><small>${c.types.map(esc).join(' + ')}</small></div><span class="summary-line-score">${c.score}/30</span></div>`).join('');
+  $('scoreList').innerHTML=r.typeRanks.map((x,i)=>{
+    const words=DATA.questions.filter(q=>q.type===x.name).map(q=>q.keyword);
+    return `<div><div class="score-row"><div class="score-name">${esc(x.name)} <span class="rank-badge">${i+1}位</span></div><div class="bar"><i style="width:${x.score/15*100}%"></i></div><div class="score-val">${x.score}</div></div><div class="score-meta">相关关键词：${words.map(esc).join('、')}</div></div>`;
+  }).join('');
+  $('fixedGroups').innerHTML='<h4>本次优势分层</h4>'+rankGroups.map(g=>{
+    const guidance=g.name==='核心优势'
+      ?'这部分是本次得分靠前的优势。可以留意：它们通常在哪些事情中自然出现？'
+      :g.name==='潜在优势'
+      ?'这部分同样值得关注。也许在某些任务、环境或角色中，它们会更容易被调动出来。'
+      :'这部分只是本次相对靠后，并不代表你不具备这些能力，也不意味着它们是缺点。';
+    return `<div class="group-block ${g.className}"><h4>${g.name}（${g.subtitle}）</h4><div class="chips">${g.items.map(x=>`<span class="chip">${esc(x.name)} · ${x.score}分</span>`).join('')}</div><div class="score-meta" style="margin-top:8px">${guidance}</div></div>`;
+  }).join('');
+  $('domainScores').innerHTML=r.domains.map(d=>`<div><div class="score-row"><div class="score-name">${esc(d.name)}</div><div class="bar"><i style="width:${d.score/45*100}%"></i></div><div class="score-val">${d.score}</div></div><div class="score-meta">包含：${domainTypes[d.name].join('、')}</div></div>`).join('');
+  $('careerList').innerHTML=r.careers.map((c,i)=>`<div class="career"><div class="career-top"><div class="career-name">${i+1}. ${esc(c.name)}</div><div class="career-score">${c.score}<span style="font-size:11px;color:#8b7b6d"> / 30</span></div></div><div class="career-types">优势组合：${c.types.map(esc).join(' + ')}</div><div class="career-jobs">相关职业举例：${esc(c.jobs)}</div></div>`).join('');
+  $('finalCounts').innerHTML=DATA.levels.map((l,i)=>`<div class="capacity ${counts()[i]===l.capacity?'done':''}"><div class="cap-label">${esc(l.label)}</div><div class="cap-num">${counts()[i]} / ${l.capacity}</div><small>${l.score}分 / 个</small></div>`).join('');
+}
+function resultText(){
+  const r=calc(),c=counts();
+  const now=new Date().toLocaleString('zh-CN');
+  const rankGroups=[
+    {name:'核心优势',items:r.typeRanks.slice(0,4)},
+    {name:'潜在优势',items:r.typeRanks.slice(4,7)},
+    {name:'边缘优势',items:r.typeRanks.slice(7,9)}
+  ];
+  const domainTypes={
+    '思维优势':['学习力','创新力','分析力'],
+    '执行优势':['驱动力','目标力','行动力'],
+    '关系优势':['引领力','交往力','共情力']
+  };
+  const lines=[];
+  lines.push('个人优势成长报告');
+  lines.push('PERSONAL STRENGTHS REPORT');
+  lines.push('生成时间：'+now);
+  lines.push('');
+  lines.push('写在前面');
+  lines.push('这份报告记录的是你对27个优势关键词的本次选择。它不是给你贴上的固定标签，也不需要用来评判好坏；你可以把它当作一份自我观察的记录，结合真实经历慢慢理解自己。');
+  lines.push('');
+  lines.push('一、先看看你的优势画像');
+  lines.push('本次得分排名前四位的优势：'+rankGroups[0].items.map(x=>x.name+'（'+x.score+'分）').join('、')+'。');
+  lines.push('排名第5至第7位的优势：'+rankGroups[1].items.map(x=>x.name+'（'+x.score+'分）').join('、')+'。');
+  lines.push('本次得分最高的优势领域是：'+[...r.domains].sort((a,b)=>b.score-a.score)[0].name+'。');
+  lines.push('职业六分仪中得分靠前的方向是：'+r.careers.slice(0,2).map(x=>x.name+'（'+x.score+'分）').join('、')+'。这些方向来自原测评设定的优势组合，可作为探索活动偏好的线索。');
+  lines.push('');
+  lines.push('二、你的核心优势、潜在优势与边缘优势');
+  rankGroups.forEach(group=>{
+    lines.push('');
+    lines.push('【'+group.name+'】');
+    if(group.name==='核心优势'){
+      lines.push('这四种优势在本次得分中位于前列。可以回想一下：它们是否经常出现在你自然投入、做起来比较顺手，或愿意主动承担的事情里？');
+    }else if(group.name==='潜在优势'){
+      lines.push('这三种优势位于本次排名第5至第7位。它们同样值得留意，也许会在特定任务、环境或关系中表现得更明显。');
+    }else{
+      lines.push('这两种优势在本次排名中相对靠后。这并不代表你不具备它们，也不意味着它们是缺点；它们只是本次没有成为最突出的选择。');
+    }
+    group.items.forEach(item=>{
+      const qs=DATA.questions.filter(q=>q.type===item.name);
+      lines.push('');
+      lines.push(item.name+'｜'+item.score+'分');
+      lines.push('相关关键词：'+qs.map(q=>q.keyword).join('、'));
+      qs.forEach(q=>{
+        lines.push('  · '+q.keyword+'：'+q.desc.join('；'));
+      });
+    });
+  });
+  lines.push('');
+  lines.push('三、九种优势类型完整排名');
+  r.typeRanks.forEach((item,i)=>{
+    const words=DATA.questions.filter(q=>q.type===item.name).map(q=>q.keyword);
+    lines.push((i+1)+'. '+item.name+'｜'+item.score+'分｜关键词：'+words.join('、'));
+  });
+  lines.push('');
+  lines.push('四、27个关键词的四档归类记录');
+  DATA.levels.forEach((level,i)=>{
+    const words=DATA.questions.filter((q,idx)=>answers[idx]===level.id).map(q=>q.keyword);
+    lines.push(level.label+'（'+level.score+'分/个，共'+c[i]+'个）：');
+    lines.push(words.length?words.join('、'):'本档暂无关键词');
+  });
+  lines.push('');
+  lines.push('五、三大优势领域得分');
+  r.domains.forEach(d=>{
+    lines.push(d.name+'：'+d.score+'分');
+    lines.push('包含的优势类型：'+domainTypes[d.name].join('、'));
+  });
+  lines.push('');
+  lines.push('六、职业六分仪');
+  r.careers.forEach((career,i)=>{
+    lines.push((i+1)+'. '+career.name+'｜'+career.score+'分');
+    lines.push('优势组合：'+career.types.join(' + '));
+    lines.push('原测评列举的相关职业：'+career.jobs);
+  });
+  lines.push('');
+  lines.push('七、给自己的几个回顾问题');
+  lines.push('1. 看到核心优势中的这些关键词，你会想到哪些具体经历？');
+  lines.push('2. 哪一种优势曾经帮助你解决问题、完成任务，或与他人建立连接？');
+  lines.push('3. 潜在优势有没有可能在某些新环境、新角色或新目标中得到更多发挥？');
+  lines.push('4. 接下来，你想有意识地在哪一件小事上运用自己的优势？');
+  lines.push('');
+  lines.push('最后，优势不需要被一次测评定义。你可以带着好奇心观察自己，也允许自己随着经历与成长不断变化。');
+  lines.push('');
+  lines.push('—— 本报告依据沐言教练优势专题训练营课程整理的27个优势关键词及本次作答结果生成。');
+  return lines.join(String.fromCharCode(10));
+}
+function download(){const blob=new Blob(['\ufeff'+resultText()],{type:'text/plain;charset=utf-8'});const url=URL.createObjectURL(blob);const a=document.createElement('a');a.href=url;a.download='个人优势成长报告.txt';document.body.appendChild(a);a.click();a.remove();URL.revokeObjectURL(url);}
+let html2canvasLoader = null;
+function loadHtml2Canvas(){
+  if(window.html2canvas)return Promise.resolve(window.html2canvas);
+  if(html2canvasLoader)return html2canvasLoader;
+  html2canvasLoader=new Promise((resolve,reject)=>{
+    const script=document.createElement('script');
+    script.src='https://cdn.jsdelivr.net/npm/html2canvas@1.4.1/dist/html2canvas.min.js';
+    script.onload=()=>window.html2canvas?resolve(window.html2canvas):reject(new Error('长图组件加载失败'));
+    script.onerror=()=>reject(new Error('无法连接长图生成组件，请检查网络后重试'));
+    document.head.appendChild(script);
+  });
+  return html2canvasLoader;
+}
+async function saveResultImage(){
+  const btn=$('saveImageBtn'), hint=$('exportHint');
+  if(!allDone()||!isValidAllocation()){
+    hint.textContent='请先完成全部27题，并确保四档各不超过7个，再保存结果长图。';
+    return;
+  }
+  btn.disabled=true;btn.textContent='正在生成长图…';
+  hint.textContent='正在整理测评结果，请稍候，不要关闭页面。';
+  let staging=null;
+  try{
+    const capture=await loadHtml2Canvas();
+    const app=document.createElement('div');
+    app.style.cssText='position:fixed;left:-10000px;top:0;width:720px;z-index:-1;background:#f8f3ed;padding:18px 24px 28px;box-sizing:border-box;';
+    const clone=$('resultView').cloneNode(true);
+    clone.classList.remove('hidden');
+    clone.style.cssText='display:block!important;width:100%;max-width:none;margin:0;padding:0;';
+    clone.querySelectorAll('.result-actions,#editBtn,#restartBtn,.footer').forEach(el=>{
+      const parent=el.closest('.center');
+      if(el.id==='editBtn'||el.id==='restartBtn'){if(parent)parent.remove();else el.remove();}
+      else el.remove();
+    });
+    app.appendChild(clone);document.body.appendChild(app);staging=app;
+    await new Promise(resolve=>requestAnimationFrame(()=>requestAnimationFrame(resolve)));
+    const canvas=await capture(clone,{
+      backgroundColor:'#f8f3ed',scale:2,useCORS:true,logging:false,
+      width:720,windowWidth:720,scrollX:0,scrollY:0
+    });
+    const blob=await new Promise((resolve,reject)=>canvas.toBlob(b=>b?resolve(b):reject(new Error('图片生成失败')),'image/png'));
+    const url=URL.createObjectURL(blob);
+    const a=document.createElement('a');
+    const date=new Date(),stamp=[date.getFullYear(),String(date.getMonth()+1).padStart(2,'0'),String(date.getDate()).padStart(2,'0')].join('');
+    a.href=url;a.download=`个人优势测评结果_${stamp}.png`;
+    document.body.appendChild(a);a.click();a.remove();
+    setTimeout(()=>URL.revokeObjectURL(url),30000);
+    hint.textContent='长图已生成。如果手机没有自动保存，请在浏览器下载列表中查看图片。';
+  }catch(err){
+    console.error(err);
+    hint.textContent=(err&&err.message?err.message:'长图生成失败')+'。请确认网络连接正常后重试；也可以继续下载文字版结果。';
+  }finally{
+    if(staging)staging.remove();
+    btn.disabled=false;btn.textContent='保存结果长图';
+  }
+}
+function clearSaved(){if(confirm('确定清除本机保存的答题记录吗？此操作不可撤销。')){localStorage.removeItem(STORAGE_KEY);answers=Array(DATA.questions.length).fill(null);current=0;renderIntro();}}
+$('startBtn').addEventListener('click',()=>{if(answers.some(a=>a!==null)){if(!confirm('本机已有答题记录。重新开始将清空旧答案，确定继续吗？'))return;answers=Array(DATA.questions.length).fill(null);localStorage.removeItem(STORAGE_KEY);}current=0;show('quiz');renderQuestion();});
+$('resumeBtn').addEventListener('click',()=>{if(allDone()&&isValidAllocation()){renderResults();show('result');}else{show('quiz');renderQuestion();}});
+$('clearSavedBtn').addEventListener('click',clearSaved);
+$('prevBtn').addEventListener('click',prev);$('nextBtn').addEventListener('click',next);
+$('viewUpdatedBtn').addEventListener('click',()=>{if(allDone()&&isValidAllocation()){renderResults();show('result');}else{ $('questionError').textContent='请先完成全部27题，并确保每档不超过7个，再查看结果。';}});
+$('backIntroBtn').addEventListener('click',()=>{renderIntro();show('intro');});
+$('saveImageBtn').addEventListener('click',saveResultImage);$('downloadBtn').addEventListener('click',download);
+$('editBtn').addEventListener('click',()=>{current=0;show('quiz');renderQuestion();});
+$('restartBtn').addEventListener('click',()=>{if(confirm('重新开始会清除当前全部答案，确定继续吗？')){answers=Array(DATA.questions.length).fill(null);current=0;localStorage.removeItem(STORAGE_KEY);renderIntro();show('intro');}});
+const had=load();renderIntro();
+if(had&&allDone()&&isValidAllocation()){ $('savedNote').textContent='已找到一份完整答题记录，可继续查看上次结果。'; }
+else if(had&&allDone()){ $('savedNote').textContent='已找到完整答题记录，但有档位超过7个，可继续修改。'; }
+</script>
+</body>
+</html>
